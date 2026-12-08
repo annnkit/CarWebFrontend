@@ -1,6 +1,4 @@
-from pathlib import Path
-
-readme = r"""# Car Catalog – Used Car Selling Platform
+# Car Catalog – Used Car Selling Platform
 
 A full-stack used-car catalog and sales-recording application. Buyers can browse available cars, save listings, view vehicle details, and submit purchase requests. Administrators can manage inventory, update listings, review sold cars, and restore cars to the showroom.
 
@@ -277,7 +275,3 @@ npm run preview
 ## License
 
 Add the license and ownership information applicable to this project before distributing it.
-"""
-path = Path("/mnt/data/README.md")
-path.write_text(readme, encoding="utf-8")
-print(f"Created {path} ({path.stat().st_size} bytes)")
